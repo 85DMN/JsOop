@@ -1,4 +1,4 @@
-export class Character {
+export default class Character {
     constructor(z){
         const vatr = ['Boverman', 'Swordsman','Magician', 'Daemon', 'Undead', 'Zombie'];        
         if (typeof z.name === 'string'){//проверка типа данных
